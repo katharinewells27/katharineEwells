@@ -387,6 +387,8 @@ section {
 }
 
 .project-card:hover .project-image img { transform: scale(1.03); }
+.project-image--contain img { object-fit: contain; }
+.project-card:hover .project-image--contain img { transform: none; }
 
 .project-body { padding-top: 8px; }
 
@@ -476,28 +478,30 @@ section {
 }
 
 .about-photo {
-  aspect-ratio: 4 / 5;
-  overflow: hidden;
+  margin: 0;
   border: 1px solid var(--rule);
   background: var(--bg-alt);
 }
 
 .about-photo img {
+  display: block;
   width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 54% center;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
 }
 
 .about-volunteer {
+  margin: 0;
   border: 1px solid var(--rule);
   background: var(--bg-alt);
 }
 
 .about-volunteer img {
+  display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
 }
 
 .about-volunteer a:focus-visible {
@@ -519,24 +523,13 @@ section {
 }
 
 .about-prose p {
-  font-family: 'Fraunces', Georgia, serif;
+  font-family: 'Inter Tight', system-ui, sans-serif;
   font-weight: 400;
-  font-size: 21px;
-  line-height: 1.55;
+  font-size: 17px;
+  line-height: 1.7;
   color: var(--ink-soft);
   margin-bottom: 1.2em;
 }
-
-.about-prose p:first-child::first-letter {
-  font-family: 'Fraunces', serif;
-  font-size: 5em;
-  line-height: 0.85;
-  float: left;
-  padding: 6px 12px 0 0;
-  color: var(--accent);
-  font-weight: 600;
-}
-
 
 /* CV-style lists (Experience, Education) */
 .cv-list {

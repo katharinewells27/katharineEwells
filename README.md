@@ -12,7 +12,7 @@ A static, multi-page portfolio based on the supplied GIS Portfolio Template. The
 
 ## Content and Assets
 
-Update the shared profile, education, experience, skills, and featured project records in `config.js`. `resume.html` is a print-styled web résumé; `assets/resume/Katharine_Wells_Resume.docx` preserves the supplied Word file. The supplied headshot, exact poster submissions, SEDAAG award photo, and original course maps are linked from the relevant pages.
+Update the shared profile, education, experience, skills, and featured project records in `config.js`. `resume.html` is a print-styled web résumé; `assets/resume/Katharine-Wells-Resume.docx` preserves the supplied Word file. The supplied headshot, exact poster submissions, SEDAAG award photo, and original course maps are linked from the relevant pages.
 
 The Live and Learn 2.0 report-release link is included in the LLOI project and research-materials list. The MLS project links the original user-supplied SEDAAG 2026 presentation and poster files. Figures labeled as working-paper drafts are excerpts, not a final report; the complete draft is not hosted here. Research posters are labeled as original files and linked directly rather than presented as redesigned or verified final publications.
 

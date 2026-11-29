@@ -10,11 +10,11 @@ const CONFIG = {
 
   shortBio: `My name is Katharine Wells, I am currently pursuing a B.S. in Sociology at the University of Richmond, with a minor in Data Science and Statistics. I am passionate about social communities, philanthropy, and public service. I study how history, institutions, and the built and social environment shape everyday communities. I am especially interested in pursuing further education in urban planning and in turning research into practical policy and action that communities, local municipalities, and active decision-makers can use to address an increasingly complex, international developing world.`,
 
-  longBio: `I am completing a B.S. in Sociology at the University of Richmond, with a minor in Data Science and Statistics, and expect to graduate in May 2027. My studies have led me to ask how institutions, history, and the built environment shape people's access to housing, education, and public resources.
+  longBio: `I am completing a B.S. in Sociology at the University of Richmond, with a minor in Data Science and Statistics, and expect to graduate in May 2027. My studies have led me to ask how institutions, history, and the built and social environments shape people's access to housing, education, and public resources.
 
   Through the Live and Learn project, I contribute to collaborative spatial research on housing and educational opportunity in metropolitan Richmond. I work with census, school-boundary, housing, and listing data using R and ArcGIS Pro, and help communicate findings through maps, presentations, and policy-oriented materials. The experience has made clear to me that research can help communities and public decision-makers assess practical responses, not only describe disparities.
 
-  I am interested in urban planning, inclusive housing and education policy, and public-service work that links evidence to implementation. My community engagement includes mentoring Tanzanian students with Unite the World with Africa Foundation and leading First Aid and CPR training. These experiences shape my interest in working across local and global contexts and in approaches to urban development that expand opportunity.`,
+  I am interested in urban planning, inclusive housing and education policy, and public-service work that links evidence to implementation. In Tanzania, I have mentored students and led First Aid and CPR training with Unite the World with Africa Foundation (UNITE). At the University of Richmond, I serve as President and Panelist for The Diabetes Link, building peer community and advocating for students with Type 1 diabetes. I am also a Youth Ambassador for Breakthrough T1D, supporting outreach, fundraising, and education. These experiences shape my interest in working across local and global contexts and in approaches to urban development that expand opportunity.`,
 
   education: [
     {
@@ -39,28 +39,29 @@ const CONFIG = {
       blurb: "Contribute to collaborative spatial research on housing, school attendance boundaries, and educational opportunity in metropolitan Richmond."
     },
     {
-      role: "Content Tutor and Italian Language Tutor",
+      role: "Italian Language & Content Tutor",
       org: "Weinstein Learning Center · University of Richmond",
       years: "Spring 2026 – present",
       blurb: "Tutor students in Italian and academic content, adapting explanations to individual learning needs."
     },
     {
       role: "President and Panelist",
-      org: "Richmond College Diabetes Network",
+      org: "The Diabetes Link · University of Richmond",
       years: "January 2024 – present",
-      blurb: "Organize student events and peer-support activities, and connect students and families with university and community resources."
+      blurb: "Build a peer community, organize campus events, and advocate for students with Type 1 diabetes while connecting students and families with university and community resources.",
+      link: { href: "cookies-for-a-cure.html", label: "Cookies for a Cure: event and photos" }
     },
     {
       role: "Youth Ambassador",
       org: "Breakthrough T1D",
       years: "September 2018 – present",
-      blurb: "Participate in outreach, fundraising, and community education supporting people affected by Type 1 diabetes."
+      blurb: "Support outreach, fundraising, and community education for people affected by Type 1 diabetes; mentor young people on independent living."
     },
     {
       role: "Field Intern and Volunteer",
-      org: "Unite the World with Africa Foundation",
+      org: "Unite the World with Africa Foundation (UNITE)",
       years: "June 2022 – present",
-      blurb: "Mentor students and support community education and sustainability initiatives."
+      blurb: "Mentor Tanzanian students, lead First Aid and CPR training, and support community education and sustainability initiatives."
     },
     {
       role: "Manager, Bartender, Server, and Busser",
@@ -103,7 +104,8 @@ const CONFIG = {
       title: "Housing and Educational Opportunity",
       year: "2026–ongoing",
       type: "Collaborative Research",
-      thumbnail: "images/projects/lloi-poster-cover.svg",
+      thumbnail: "assets/img/community/sedaag-presentation-2026.jpg",
+      thumbnailAlt: "Katharine Wells presenting the Live and Learn Opportunity Index poster at SEDAAG",
       blurb: "A regional research project examining how housing, socioeconomic conditions, and school attendance boundaries overlap across metropolitan Richmond.",
       tags: ["R", "ArcGIS Pro", "Education"],
       detailPage: "project-opportunity.html",
@@ -114,7 +116,8 @@ const CONFIG = {
       title: "School Assignments in Home Listings",
       year: "2026",
       type: "Spatial Data Audit",
-      thumbnail: "images/projects/mls-poster-cover.svg",
+      thumbnail: "research-assets/photos/geocon-mls-poster.jpg",
+      thumbnailAlt: "Katharine Wells beside the MLS school-assignment research poster at VAMLIS GeoCon",
       blurb: "Collaborative research comparing school assignment information in multiple-listing data with spatially verified boundaries.",
       tags: ["GIS", "Housing", "Data quality"],
       detailPage: "project-mls.html",
@@ -125,7 +128,9 @@ const CONFIG = {
       title: "Medical Racism",
       year: "Coursework",
       type: "SOC 379 · Video",
-      thumbnail: "images/projects/medical-racism.svg",
+      thumbnail: "assets/img/projects/medical-racism-cohort.jpg",
+      thumbnailAlt: "Katharine Wells with her sociology professor and peers from the medical racism course",
+      thumbnailContain: true,
       blurb: "A public-sociology video examining Virginia's history of medical racism and eugenics through archival sources and objects.",
       tags: ["Sociology", "Coursework", "Video"],
       detailPage: "project-medical-racism.html",
@@ -159,6 +164,7 @@ const CONFIG = {
       year: "2026",
       type: "Geography Coursework",
       thumbnail: "research-assets/maps/RVA-Waste-Dumping-Sites-Katharine-Wells.png",
+      thumbnailAlt: "Coursework map of Richmond-area waste-dumping sites and population patterns",
       blurb: "Selected geography coursework maps exploring waste-dumping sites, population, business sustainability, and rent.",
       tags: ["ArcGIS Pro", "Cartography", "Coursework"],
       detailPage: "project-maps.html",
@@ -166,7 +172,7 @@ const CONFIG = {
     }
   ],
 
-  contactLead: "I welcome conversations about my academic work, experience, or possible collaboration.",
+  contactLead: "I welcome conversations about my academic work, experience, and possible collaboration.",
   siteTitle: "Sociology · Data · Public Policy",
   footerYear: "auto"
 };

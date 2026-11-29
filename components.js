@@ -68,7 +68,7 @@
           '<a href="index.html"     class="' + active('index.html') + '"' + current('index.html') + '>Home</a>' +
           '<a href="projects.html"  class="' + active('projects.html') + '"' + current('projects.html') + '>Work</a>' +
           '<a href="about.html"     class="' + active('about.html') + '"' + current('about.html') + '>About</a>' +
-          '<a href="resume.html"    class="' + active('resume.html') + '"' + current('resume.html') + '>Résumé</a>' +
+          '<a href="resume.html"    class="' + active('resume.html') + '"' + current('resume.html') + '>CV</a>' +
           '<a href="contact.html"   class="' + active('contact.html') + '"' + current('contact.html') + '>Contact</a>' +
         '</nav>' +
       '</div>';
@@ -135,9 +135,9 @@
 
     return (
       '<a class="project-card" href="' + escapeHTML(detail) + '">' +
-        '<div class="project-image">' +
+        '<div class="project-image' + (p.thumbnailContain ? ' project-image--contain' : '') + '">' +
           (p.thumbnail
-            ? '<img src="' + escapeHTML(p.thumbnail) + '" alt="' + escapeHTML(p.title || '') + '" loading="lazy" />'
+            ? '<img src="' + escapeHTML(p.thumbnail) + '" alt="' + escapeHTML(p.thumbnailAlt || '') + '" loading="lazy" />'
             : '') +
         '</div>' +
         '<div class="project-body">' +
@@ -206,6 +206,7 @@
             '<div class="cv-row-title">' + escapeHTML(e.role || '') + '</div>' +
             '<div class="cv-row-org">'   + escapeHTML(e.org || '') + '</div>' +
             (e.blurb ? '<div class="cv-row-note">' + escapeHTML(e.blurb) + '</div>' : '') +
+            (e.link ? '<div class="cv-row-link"><a class="link-primary" href="' + escapeHTML(e.link.href) + '">' + escapeHTML(e.link.label) + ' →</a></div>' : '') +
           '</div>' +
         '</li>'
       );

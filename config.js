@@ -8,9 +8,9 @@ const CONFIG = {
   website: "",
   headshot: "assets/img/katharine-wells-headshot.jpg",
 
-  shortBio: `My name is Katharine Wells, I am currently pursuing a B.S. in Sociology at the University of Richmond, with a minor in Data Science and Statistics. I am passionate about social communities, philanthropy, and public service. I study how history, institutions, and the built and social environment shape everyday communities. I am especially interested in pursuing further education in urban planning and in turning research into practical policy and action that communities, local municipalities, and active decision-makers can use to address an increasingly complex, international developing world.`,
+  shortBio: `My name is Katharine Wells, I am currently pursuing a B.A. in Sociology at the University of Richmond, with a minor in Data Science and Statistics. I am passionate about social communities, philanthropy, and public service. I study how history, institutions, and the built and social environment shape everyday communities. I am especially interested in pursuing further education in urban planning and in turning research into practical policy and action that communities, local municipalities, and active decision-makers can use to address an increasingly complex, international developing world.`,
 
-  longBio: `I am completing a B.S. in Sociology at the University of Richmond, with a minor in Data Science and Statistics, and expect to graduate in May 2027. My studies have led me to ask how institutions, history, and the built and social environments shape people's access to housing, education, and public resources.
+  longBio: `I am completing a B.A. in Sociology at the University of Richmond, with a minor in Data Science and Statistics, and expect to graduate in May 2027. My studies have led me to ask how institutions, history, and the built and social environments shape people's access to housing, education, and public resources.
 
   Through the Live and Learn project, I contribute to collaborative spatial research on housing and educational opportunity in metropolitan Richmond. I work with census, school-boundary, housing, and listing data using R and ArcGIS Pro, and help communicate findings through maps, presentations, and policy-oriented materials. The experience has made clear to me that research can help communities and public decision-makers assess practical responses, not only describe disparities.
 
@@ -19,7 +19,7 @@ const CONFIG = {
   education: [
     {
       school: "University of Richmond",
-      degree: "B.S. in Sociology · Minor in Data Science & Statistics",
+      degree: "B.A. in Sociology · Minor in Data Science & Statistics",
       year: "Expected May 2027",
       note: "GPA: 3.80 · Dean's List (2023–2026) · Phi Eta Sigma National Honor Society (2024–2026)"
     },
@@ -106,7 +106,7 @@ const CONFIG = {
       type: "Collaborative Research",
       thumbnail: "assets/img/community/sedaag-presentation-2026.jpg",
       thumbnailAlt: "Katharine Wells presenting the Live and Learn Opportunity Index poster at SEDAAG",
-      blurb: "A regional research project examining how housing, socioeconomic conditions, and school attendance boundaries overlap across metropolitan Richmond.",
+      blurb: "A regional research project examining housing, socioeconomic conditions, and school attendance boundaries. The pictured SEDAAG poster is by Katharine Wells and Kyle Redican; see project details for additional presentation credits.",
       tags: ["R", "ArcGIS Pro", "Education"],
       detailPage: "project-opportunity.html",
       featured: true
@@ -118,7 +118,7 @@ const CONFIG = {
       type: "Spatial Data Audit",
       thumbnail: "research-assets/photos/geocon-mls-poster.jpg",
       thumbnailAlt: "Katharine Wells beside the MLS school-assignment research poster at VAMLIS GeoCon",
-      blurb: "Collaborative research comparing school assignment information in multiple-listing data with spatially verified boundaries.",
+      blurb: "Collaborative research comparing school assignments in listings with spatially verified boundaries. The VAMLIS poster is by Katharine Wells, Hays Stritikus, Savannah Hollen, Tom Shields, and Kyle Redican.",
       tags: ["GIS", "Housing", "Data quality"],
       detailPage: "project-mls.html",
       featured: false
